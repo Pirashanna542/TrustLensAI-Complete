@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">TrustLens AI</string>
+
+    <string name="back">← Back</string>
+    <string name="smart_url_checker">Smart URL Checker</string>
+    <string name="check_suspicious_links">Check suspicious website links</string>
+    <string name="enter_website_url">Enter website URL...</string>
+    <string name="check_website_url">Check Website URL</string>
+    <string name="url_analysis_result">URL analysis result will appear here.</string>
+</resources>

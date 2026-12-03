@@ -1,0 +1,31 @@
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Android Studio
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+captures/
+
+# Android signing keys
+*.jks
+*.keystore
+
+# Laravel
+**/vendor/
+**/node_modules/
+**/storage/logs/*
+**/storage/framework/cache/*
+**/storage/framework/sessions/*
+**/storage/framework/views/*
+**/bootstrap/cache/*.php
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
